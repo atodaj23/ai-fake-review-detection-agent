@@ -1,6 +1,6 @@
 # AI Fake Review Detection Agent
 
-## 1. Group Members and Roles
+## 1. Team Members and Contributions
 
 - **Anxhela Todaj**: AI model implementation (Logistic Regression & XGBoost), training & evaluation logic.  
 - **Ergi Lika**: Data preprocessing, Streamlit interface development, ethical reflection analysis.
